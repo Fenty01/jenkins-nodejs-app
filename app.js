@@ -2,7 +2,7 @@ const http = require('http');
 
 const server = http.createServer((req, res) => {
   res.writeHead(200, {'Content-Type': 'text/plain'});
-  res.end('Hello from Jenkins Pipeline!');
+  res.end('Hello from Jenkins Pipeline! Webhook is working!');
 });
 
 server.listen(3000, () => {
