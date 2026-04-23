@@ -25,7 +25,7 @@ pipeline {
             steps {
                 sh '''
                     zip -r app-artifact.zip . -x "*.git*"
-                    aws s3 cp app-artifact.zip s3://jenkins-artifacts-123/builds/app-artifact-${BUILD_NUMBER}.zip
+                    aws s3 cp app-artifact.zip s3://jenkins-artifacts-iyanu/builds/app-artifact-${BUILD_NUMBER}.zip
                 '''
             }
         }
